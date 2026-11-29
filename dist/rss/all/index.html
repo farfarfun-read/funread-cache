@@ -120,24 +120,24 @@ body {
 </head>
 <body>
   <main class="wrap">
-    <div id="update-banner" class="banner">  <span>检测到新版 FunRead 订阅源入口（含新频道或新线路），点击即可原地覆盖升级：</span>  <div class="actions">    <a class="btn btn-primary" data-import-path="entry.json" data-import-kind="rssSource" href="#">一键更新订阅源</a>  </div></div>
+    <div id="update-banner" class="banner">  <span>检测到新版 FunRead 订阅源入口（含新频道或新线路），点击即可原地覆盖升级：</span>  <div class="actions">    <a class="btn btn-primary" data-import-path="entry.json" data-import-kind="rssSource" data-import-client="funread" href="funread://import/rssSource?src=https%3A%2F%2Ffarfarfun-read.github.io%2Ffunread-cache%2Fdist%2Fentry.json">FunRead 更新订阅源</a>    <a class="btn btn-soft" data-import-path="entry.json" data-import-kind="rssSource" data-import-client="legado" href="legado://import/rssSource?src=https%3A%2F%2Ffarfarfun-read.github.io%2Ffunread-cache%2Fdist%2Fentry.json">阅读 更新订阅源</a>  </div></div>
     <section class="card hero">
       <div>
         <h1>全量启用订阅源</h1>
         <p>B 端源池全部已启用 RSS 订阅源，按质量与稳定性降序排列</p>
         <div class="meta-row">
           <span class="pill">共 26 条 · 1 个分片</span>
-          <span>版本 2026.11.29-1638</span>
-          <span>更新时间 2026-11-29 16:38 UTC</span>
+          <span>版本 2026.11.29-1647</span>
+          <span>更新时间 2026-11-29 16:47 UTC</span>
         </div>
       </div>
       <div class="actions">
         <a class="btn btn-ghost" href="../../index.html">返回总览</a>
-        <a class="btn btn-soft" data-import-path="entry.json" data-import-kind="rssSource" href="#">更新订阅源</a>
+        <a class="btn btn-soft" data-import-path="entry.json" data-import-kind="rssSource" href="funread://import/rssSource?src=https%3A%2F%2Ffarfarfun-read.github.io%2Ffunread-cache%2Fdist%2Fentry.json">更新订阅源</a>
       </div>
     </section>
     <div class="card controls">  <div class="ctrl-group">    <span>客户端</span>    <div class="seg">      <button type="button" data-seg-client="funread">FunRead App</button>      <button type="button" data-seg-client="legado">开源阅读 (Legado)</button>    </div>  </div>  <div class="ctrl-group">    <span>下载线路</span>    <div class="seg"><button type="button" data-seg-mirror="pages">GitHub Pages</button><button type="button" data-seg-mirror="jsdelivr">jsDelivr CDN</button><button type="button" data-seg-mirror="raw">GitHub Raw</button></div>  </div></div>
-    <section class="list"><article class="item" id="part-001">  <div class="item-head">    <span class="item-title">全量启用订阅源 · 第 1 批</span>    <span class="pill">26 条 · 50.4 KB</span>  </div>  <div class="item-sub">质量排序 #1–#26 · 共 26 条</div>  <div class="actions">    <a class="btn btn-primary" data-import-path="rss/all/part-001.json" data-import-kind="rssSource" href="#">一键导入</a>    <a class="btn btn-soft" data-import-path="rss/all/part-001.json" data-import-kind="rssSource" data-import-client="funread" href="#">FunRead 导入</a>    <a class="btn btn-soft" data-import-path="rss/all/part-001.json" data-import-kind="rssSource" data-import-client="legado" href="#">阅读(Legado) 导入</a>    <button type="button" class="btn btn-ghost" data-copy-path="rss/all/part-001.json">复制链接</button>  </div></article></section>
+    <section class="list"><article class="item" id="part-001">  <div class="item-head">    <span class="item-title">全量启用订阅源 · 第 1 批</span>    <span class="pill">26 条 · 50.4 KB</span>  </div>  <div class="item-sub">质量排序 #1–#26 · 共 26 条</div>  <div class="actions">    <a class="btn btn-primary" data-import-path="rss/all/part-001.json" data-import-kind="rssSource" data-import-client="funread" href="funread://import/rssSource?src=https%3A%2F%2Ffarfarfun-read.github.io%2Ffunread-cache%2Fdist%2Frss%2Fall%2Fpart-001.json">FunRead 导入</a>    <a class="btn btn-soft" data-import-path="rss/all/part-001.json" data-import-kind="rssSource" data-import-client="legado" href="legado://import/rssSource?src=https%3A%2F%2Ffarfarfun-read.github.io%2Ffunread-cache%2Fdist%2Frss%2Fall%2Fpart-001.json">阅读(Legado) 导入</a>    <button type="button" class="btn btn-ghost" data-copy-path="rss/all/part-001.json">复制链接</button>  </div></article></section>
     <footer class="footer">FunRead B 端源池自动发布 · 仓库 farfarfun-read/funread-cache</footer>
   </main>
   <div id="toast" class="toast"></div>
@@ -150,9 +150,16 @@ body {
   const mirrors = cfg.mirrors || {};
   const mirrorKeys = Object.keys(mirrors);
 
-  let client = localStorage.getItem(CLIENT_KEY) || "funread";
+  function safeGet(k) {
+    try { return localStorage.getItem(k); } catch (_) { return null; }
+  }
+  function safeSet(k, v) {
+    try { localStorage.setItem(k, v); } catch (_) {}
+  }
+
+  let client = safeGet(CLIENT_KEY) || "funread";
   if (client !== "funread" && client !== "legado") client = "funread";
-  let mirror = localStorage.getItem(MIRROR_KEY) || mirrorKeys[0] || "pages";
+  let mirror = safeGet(MIRROR_KEY) || mirrorKeys[0] || "pages";
   if (!mirrors[mirror]) mirror = mirrorKeys[0] || "pages";
 
   function baseUrl() {
@@ -210,14 +217,14 @@ body {
   document.querySelectorAll("[data-seg-client]").forEach(btn => {
     btn.addEventListener("click", () => {
       client = btn.dataset.segClient;
-      localStorage.setItem(CLIENT_KEY, client);
+      safeSet(CLIENT_KEY, client);
       refreshLinks();
     });
   });
   document.querySelectorAll("[data-seg-mirror]").forEach(btn => {
     btn.addEventListener("click", () => {
       mirror = btn.dataset.segMirror;
-      localStorage.setItem(MIRROR_KEY, mirror);
+      safeSet(MIRROR_KEY, mirror);
       refreshLinks();
     });
   });
