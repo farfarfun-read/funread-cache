@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "release_id": "2026.11.29-1621",
+  "updated_at": "2026-11-29 16:21 UTC",
+  "items": [
+    {
+      "title": "可发现 / 分类浏览书源 · 汇总导入页（共 60 条 · 1 批）",
+      "summary": "内置榜单与分类发现规则，适合在「发现」页直接淘书",
+      "updated_at": "2026-11-29 16:21 UTC",
+      "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
+      "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=1"
+    },
+    {
+      "title": "可发现 / 分类浏览书源 · 第 1 批（60 条）",
+      "summary": "质量排序 #1–#60 · 共 60 条",
+      "updated_at": "2026-11-29 16:21 UTC",
+      "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
+      "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=1#part-001"
+    }
+  ]
+}
