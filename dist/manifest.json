@@ -1,6 +1,6 @@
 {
-  "release_id": "2026.11.29-1621",
-  "generated_at": "2026-11-29 16:21 UTC",
+  "release_id": "2026.11.29-1638",
+  "generated_at": "2026-11-29 16:38 UTC",
   "entry_schema_version": 1,
   "repo": "farfarfun-read/funread-cache",
   "branch": "master",
@@ -168,7 +168,7 @@
       "size": 360
     },
     "book/all/index.html": {
-      "sha256": "84299b8f6dae98a170b41752e21198872b01761a2c97d37a5c2c9f8f7a9077b2",
+      "sha256": "f21ea8c96d1c8b8df62ad71f1f11509b29b3e57251c0c206deacaa8ec225d1fe",
       "size": 10831
     },
     "book/all/part-001.json": {
@@ -176,7 +176,7 @@
       "size": 357732
     },
     "book/explore/index.html": {
-      "sha256": "90321ef419699ec98de50b95adfa29ef47cf6375c70d8db5e9c6978c8ba1113a",
+      "sha256": "6a936becfa278a7df9d946bb23c2a5bb5837c523d66584bb5dbe114f749a7477",
       "size": 10875
     },
     "book/explore/part-001.json": {
@@ -184,11 +184,11 @@
       "size": 290524
     },
     "book/locked/index.html": {
-      "sha256": "2cbe8365c10bdac122b76d4e8bc7a77c442a7184a201642cb5acdf4dacd6b984",
+      "sha256": "f20300f9bf89c0fcf990c7d4efd40ae5a6e3382625c84615d90e4bdb8fa47998",
       "size": 10106
     },
     "book/verified/index.html": {
-      "sha256": "6d55e07228ff718c6b57c0b141de738cba57f23172f46fc77a517715c232187c",
+      "sha256": "36971c4602aec09af0b13971267d0024dcbad006222aab0ffbdacc83d7d7a14a",
       "size": 10858
     },
     "book/verified/part-001.json": {
@@ -196,31 +196,31 @@
       "size": 1923
     },
     "catalogs/book-all.json": {
-      "sha256": "42daf50d565b42cac2a523bf2f18910efc379b467db23ce117c19533b95d9e39",
+      "sha256": "e2586ca6c75def71d75fa307efc6c3846f88d2cbce0a7607428304bc70409b89",
       "size": 914
     },
     "catalogs/book-explore.json": {
-      "sha256": "5e87fe33a7a35bbe1e31745d2e290c3f2134dbf6cd72641056bda98259ea591f",
+      "sha256": "8aed452bf788f39d79617fe72cea67d2e9dce6764f4c4536569dcc5b510c4082",
       "size": 946
     },
     "catalogs/book-locked.json": {
-      "sha256": "9a69f7a6303a4d78f150d190033d8c28c8c661f295cd544213ea525d74bd717e",
+      "sha256": "fd1bf97cd7562da6cf8cff866f574e1517d6340516deed2d5bb9965d8b306b73",
       "size": 546
     },
     "catalogs/book-verified.json": {
-      "sha256": "e30996f90e11ef76de9ab0cde327df1615e9dbe2a3b3f00e03812db89ffac7db",
+      "sha256": "957b75f88606671f8d2430de8543a6c5a18d74530a1a280bbe3a631f0accf05d",
       "size": 943
     },
     "catalogs/meta.json": {
-      "sha256": "2b5d697de0467c369996e26eea3e29871e660854719a8f43887ab6773abf646f",
+      "sha256": "1ff176ffed6710ef903d23267e66437d01aeacf1a775e16c6bc8c1c471c19d4b",
       "size": 1030
     },
     "catalogs/rss-all.json": {
-      "sha256": "bcf78946251fb36b7fa9149f34d1424c76d7ef2eac030b22a00431248c5f8e5f",
+      "sha256": "2daf42cf324550687d3e45614cbbaad9a674ec9599e5afb63658482acb125456",
       "size": 904
     },
     "catalogs/rss-verified.json": {
-      "sha256": "e9d6d5f39ba932b18a214fe952bc8135c4860260fbf75a8c2b843746b74e442b",
+      "sha256": "660f1d9cac6caed02c6778de5bd8191625778717e3e6aaaeafbfe00ade4d8336",
       "size": 897
     },
     "entry.json": {
@@ -228,11 +228,11 @@
       "size": 1207
     },
     "index.html": {
-      "sha256": "44faf7b70857310534faf704b64ce139968234a86c0bff4e6c0dc88e27bb1684",
+      "sha256": "f7288810010ac54e636ff8f390743223fb4ae3ea69180581b74a726bd766e470",
       "size": 13111
     },
     "rss/all/index.html": {
-      "sha256": "b9bf2d0346e0866e4e4f8aaff7ddc89116514e39f5f49e556e30cfc148a8f83e",
+      "sha256": "0caf68fec3c99eb4d1bad7af07038c27ac4ffbb5f6a2b1d996ae4534eb8f9055",
       "size": 10828
     },
     "rss/all/part-001.json": {
@@ -240,7 +240,7 @@
       "size": 51651
     },
     "rss/verified/index.html": {
-      "sha256": "2dd12496098f94181b0f3d4a216cfe19d4514ef1388ec56a8d8e43d5ec26c015",
+      "sha256": "20b98eaa030e8db21c2fb416af64970375d71b5235130f95d29f5f6b59972362",
       "size": 10831
     },
     "rss/verified/part-001.json": {
