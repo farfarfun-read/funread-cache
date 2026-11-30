@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "release_id": "2026.11.29-1647",
-  "updated_at": "2026-11-29 16:47 UTC",
+  "release_id": "2026.11.30-0941",
+  "updated_at": "2026-11-30 09:41 UTC",
   "items": [
     {
-      "title": "🔄 更新 FunRead 订阅源自身（当前 2026.11.29-1647 · 协议 v2）",
+      "title": "🔄 更新 FunRead 订阅源自身（当前 2026.11.30-0941 · 协议 v2）",
       "summary": "点击打开门户页，按当前客户端一键原地覆盖更新本订阅源（sourceUrl 永久不变）",
-      "updated_at": "2026-11-29 16:47 UTC",
+      "updated_at": "2026-11-30 09:41 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/update.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/index.html?sv=2"
     },
     {
-      "title": "📊 本期发布总览（书源 304 条 · 订阅源 26 条）",
+      "title": "📊 本期发布总览（书源 5283 条 · 订阅源 185 条）",
       "summary": "所有源均经 B 端源池去重与质量排序导出，页面内可自由切换 GitHub Pages / jsDelivr / GitHub Raw 线路",
-      "updated_at": "2026-11-29 16:47 UTC",
+      "updated_at": "2026-11-30 09:41 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/logo.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/index.html?sv=2"
     }
