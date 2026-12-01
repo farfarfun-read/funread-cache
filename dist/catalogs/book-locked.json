@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "release_id": "2026.12.01-1148",
-  "updated_at": "2026-12-01 11:48 UTC",
+  "release_id": "2026.12.01-1310",
+  "updated_at": "2026-12-01 13:10 UTC",
   "items": [
     {
       "title": "人工精修锁定书源 · 汇总导入页（共 1 条 · 1 批）",
       "summary": "经 B 端合并中心人工审核并锁定防覆盖的稳定精品书源",
-      "updated_at": "2026-12-01 11:48 UTC",
+      "updated_at": "2026-12-01 13:10 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-locked.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/locked/index.html?sv=2"
     },
     {
       "title": "人工精修锁定书源 · 第 1 批（1 条）",
       "summary": "质量排序 #1–#1 · 共 1 条",
-      "updated_at": "2026-12-01 11:48 UTC",
+      "updated_at": "2026-12-01 13:10 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-locked.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/locked/index.html?sv=2#part-001"
     }
