@@ -1,84 +1,77 @@
 {
   "schema_version": 2,
-  "release_id": "2026.12.03-2051",
-  "updated_at": "2026-12-03 20:51 UTC",
+  "release_id": "2026.12.04-1030",
+  "updated_at": "2026-12-04 10:30 UTC",
   "items": [
     {
-      "title": "可发现 / 分类浏览书源 · 汇总导入页（共 6911 条 · 10 批）",
+      "title": "可发现 / 分类浏览书源 · 汇总导入页（共 6718 条 · 9 批）",
       "summary": "内置榜单与分类发现规则，适合在「发现」页直接淘书",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2"
     },
     {
       "title": "可发现 / 分类浏览书源 · 第 1 批（1000 条）",
       "summary": "质量排序 #1–#1000 · 共 1000 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-001"
     },
     {
       "title": "可发现 / 分类浏览书源 · 第 2 批（1000 条）",
       "summary": "质量排序 #1001–#2000 · 共 1000 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-002"
     },
     {
-      "title": "可发现 / 分类浏览书源 · 第 3 批（1000 条）",
-      "summary": "质量排序 #2001–#3000 · 共 1000 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "title": "可发现 / 分类浏览书源 · 第 3 批（991 条）",
+      "summary": "质量排序 #2001–#2991 · 共 991 条",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-003"
     },
     {
-      "title": "可发现 / 分类浏览书源 · 第 4 批（700 条）",
-      "summary": "质量排序 #3001–#3700 · 共 700 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "title": "可发现 / 分类浏览书源 · 第 4 批（788 条）",
+      "summary": "质量排序 #2992–#3779 · 共 788 条",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-004"
     },
     {
-      "title": "可发现 / 分类浏览书源 · 第 5 批（924 条）",
-      "summary": "质量排序 #3701–#4624 · 共 924 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "title": "可发现 / 分类浏览书源 · 第 5 批（818 条）",
+      "summary": "质量排序 #3780–#4597 · 共 818 条",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-005"
     },
     {
-      "title": "可发现 / 分类浏览书源 · 第 6 批（505 条）",
-      "summary": "质量排序 #4625–#5129 · 共 505 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "title": "可发现 / 分类浏览书源 · 第 6 批（520 条）",
+      "summary": "质量排序 #4598–#5117 · 共 520 条",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-006"
     },
     {
-      "title": "可发现 / 分类浏览书源 · 第 7 批（604 条）",
-      "summary": "质量排序 #5130–#5733 · 共 604 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "title": "可发现 / 分类浏览书源 · 第 7 批（621 条）",
+      "summary": "质量排序 #5118–#5738 · 共 621 条",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-007"
     },
     {
-      "title": "可发现 / 分类浏览书源 · 第 8 批（608 条）",
-      "summary": "质量排序 #5734–#6341 · 共 608 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "title": "可发现 / 分类浏览书源 · 第 8 批（557 条）",
+      "summary": "质量排序 #5739–#6295 · 共 557 条",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-008"
     },
     {
-      "title": "可发现 / 分类浏览书源 · 第 9 批（471 条）",
-      "summary": "质量排序 #6342–#6812 · 共 471 条",
-      "updated_at": "2026-12-03 20:51 UTC",
+      "title": "可发现 / 分类浏览书源 · 第 9 批（423 条）",
+      "summary": "质量排序 #6296–#6718 · 共 423 条",
+      "updated_at": "2026-12-04 10:30 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-009"
-    },
-    {
-      "title": "可发现 / 分类浏览书源 · 第 10 批（99 条）",
-      "summary": "质量排序 #6813–#6911 · 共 99 条",
-      "updated_at": "2026-12-03 20:51 UTC",
-      "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-explore.svg",
-      "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/explore/index.html?sv=2#part-010"
     }
   ]
 }
