@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "release_id": "2026.12.05-0245",
-  "updated_at": "2026-12-05 02:45 UTC",
+  "release_id": "2026.12.06-0200",
+  "updated_at": "2026-12-06 02:00 UTC",
   "items": [
     {
       "title": "精选实测订阅源 · 汇总导入页（共 147 条 · 1 批）",
       "summary": "通过 B 端实测校验的资讯 / 轻阅读 RSS 订阅源",
-      "updated_at": "2026-12-05 02:45 UTC",
+      "updated_at": "2026-12-06 02:00 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/rss.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/rss/verified/index.html?sv=2"
     },
     {
       "title": "精选实测订阅源 · 第 1 批（147 条）",
       "summary": "质量排序 #1–#147 · 共 147 条",
-      "updated_at": "2026-12-05 02:45 UTC",
+      "updated_at": "2026-12-06 02:00 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/rss.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/rss/verified/index.html?sv=2#part-001"
     }
