@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "release_id": "2026.12.09-0517",
-  "updated_at": "2026-12-09 05:17 UTC",
+  "release_id": "2026.12.09-1720",
+  "updated_at": "2026-12-09 17:20 UTC",
   "items": [
     {
-      "title": "精选实测书源 · 汇总导入页（共 238 条 · 1 批）",
+      "title": "精选实测书源 · 汇总导入页（共 239 条 · 1 批）",
       "summary": "全部通过 B 端全链路实测（搜索→详情→目录→正文），优先推荐导入",
-      "updated_at": "2026-12-09 05:17 UTC",
+      "updated_at": "2026-12-09 17:20 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-verified.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/verified/index.html?sv=2"
     },
     {
-      "title": "精选实测书源 · 第 1 批（238 条）",
-      "summary": "质量排序 #1–#238 · 共 238 条",
-      "updated_at": "2026-12-09 05:17 UTC",
+      "title": "精选实测书源 · 第 1 批（239 条）",
+      "summary": "质量排序 #1–#239 · 共 239 条",
+      "updated_at": "2026-12-09 17:20 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-verified.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/verified/index.html?sv=2#part-001"
     }
