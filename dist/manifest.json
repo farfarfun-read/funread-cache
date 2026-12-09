@@ -1,6 +1,6 @@
 {
-  "release_id": "2026.12.09-1720",
-  "generated_at": "2026-12-09 17:20 UTC",
+  "release_id": "2026.12.09-1745",
+  "generated_at": "2026-12-09 17:45 UTC",
   "entry_schema_version": 2,
   "repo": "farfarfun-read/funread-cache",
   "branch": "master",
@@ -325,7 +325,7 @@
       "size": 360
     },
     "book/all/index.html": {
-      "sha256": "b321ed5e7a32f5824ed49bf4d936b3488533880ed10d59a1a8d3cc57bc963bf3",
+      "sha256": "fc61511d6b3789f53c05ea73b48a2faa34321be820caf3d59a8e05e5fcef6b55",
       "size": 20266
     },
     "book/all/part-001.json": {
@@ -369,7 +369,7 @@
       "size": 329034
     },
     "book/explore/index.html": {
-      "sha256": "11b56f8a6f1e0baa5e9e4a2f23a812cc5cfa54fe68b1647ad92feb624c3d110a",
+      "sha256": "bfd0fa648403040ad67344b1b9a2550bbca0cda0ec49499023c9dbf658aecd92",
       "size": 17615
     },
     "book/explore/part-001.json": {
@@ -401,7 +401,7 @@
       "size": 4629227
     },
     "book/locked/index.html": {
-      "sha256": "81464f215eb4491e179d9ad61e74a3dd14127d3d52c727101c72173eaa99bbb2",
+      "sha256": "4570edf14e92e5a77c7169ec37dae074d3d0c91814a3af7465b19285ab27561c",
       "size": 11590
     },
     "book/locked/part-001.json": {
@@ -409,7 +409,7 @@
       "size": 2238
     },
     "book/verified/index.html": {
-      "sha256": "cade952ab02ee359f2e9ac050826d6bcd20fa3faf377e8cda4f1aed59ffb6d49",
+      "sha256": "484918cd4a111944efeddc3cf9539beff1537d08f45df707eb23ba0bb1f8229c",
       "size": 11611
     },
     "book/verified/part-001.json": {
@@ -417,47 +417,47 @@
       "size": 1163157
     },
     "catalogs/book-all.json": {
-      "sha256": "825b9bb26038e1c8516fc980affe9058b39c8f5677daf26633a03952df9e4286",
+      "sha256": "3802f094afe6f6d34cbbaf8b887f3d71ca9c4e613b98d295794a590d169bab67",
       "size": 4317
     },
     "catalogs/book-explore.json": {
-      "sha256": "c381b2e5f6fb92d06b53d71624e4ea9f37b6589a5243a71e16332de78d481d9b",
+      "sha256": "dc5139bfdf60798137cae5cbc84191952bcd58927f397b7fedfdc4b12e4802ab",
       "size": 3344
     },
     "catalogs/book-locked.json": {
-      "sha256": "aae6e1c0e91a02639039e9be76a8e05c2499ed8262a29948289a0506b7e9d6ea",
+      "sha256": "c08ee12060c56a90a2860d6258143324a2df85a2204186e3cfbd3787ca7cb60c",
       "size": 926
     },
     "catalogs/book-verified.json": {
-      "sha256": "03c44cb41bd2f6d8402f2825069367a6c6eb2770775bb56d13b8edcb75036d09",
+      "sha256": "b9af05dc16beb4b63beabc727c96eb110059da88fbe977d8553edf87edd651aa",
       "size": 951
     },
     "catalogs/meta.json": {
-      "sha256": "2ad9388f107b041df0de8baae896da9eb93ad850c0d9aeb3afe2b7459b13213f",
+      "sha256": "acd4769e90171848214df206b3036ae1815d51d1710fb97c0272021ffca2c8e4",
       "size": 1035
     },
     "catalogs/rss-all.json": {
-      "sha256": "ba4c5d29fde29522ce1bc7db7f883d09fb9394c8f0af6015de4f6d1d4a67ed7e",
+      "sha256": "c7e19c499b79f6967d6cb3c4cdd5da4729fb07604589167bd85d72409a6316b2",
       "size": 905
     },
     "catalogs/rss-locked.json": {
-      "sha256": "abeaf6ddb0b5bef2fac0ee7ad320b82eb8ee4eec7c6d37bbb618ff261cfe6170",
+      "sha256": "ca328441ff59552fa6401a58dc384949cdc7061b8b393c76b5f636a77dbbf7d7",
       "size": 504
     },
     "catalogs/rss-verified.json": {
-      "sha256": "739e82f2fb8537e5796fc90876bf96a207954524a7081cdaec53853c6b8349ca",
+      "sha256": "f9f1459dd0aca41fa99e44bf829c6f43b3205baa56587080a3a8f37968a9c99e",
       "size": 901
     },
     "entry.json": {
-      "sha256": "1d02a732e28a2223be202ce735296f8c41f100cd36b45b9c6d0e6bdf137e11bb",
+      "sha256": "1887c1a418e700a2a7ddd61b4d4adecbec235b017bfb41a0875aefb1952c35e6",
       "size": 1323
     },
     "index.html": {
-      "sha256": "c56814fc0da8591408cc4f28e8c128fc3469632a90cc6209b5eb76d8cdf10e05",
+      "sha256": "44e4f7daa0eb7f173109772ec35831edb16fea022b6dee0f97bf9439210bc91e",
       "size": 14187
     },
     "rss/all/index.html": {
-      "sha256": "79b470aa59165b828108f001740df9568d891e411520f1e0630a8e668fdcc4d4",
+      "sha256": "d6140d1f4b4719605647a3363767b57030034b121488db1e706bf93e720a6808",
       "size": 11566
     },
     "rss/all/part-001.json": {
@@ -465,11 +465,11 @@
       "size": 1796755
     },
     "rss/locked/index.html": {
-      "sha256": "3bdd860f1a7b6a6dc14b0271f933f8353ea10a7df200a86e0f74ca6f95315a17",
+      "sha256": "d4e2259e2b8fca1ca7f57abd9464e0110bb4a2ccc4850b4b6106802f7f46417e",
       "size": 10694
     },
     "rss/verified/index.html": {
-      "sha256": "a3dcac6831313e046ee90cbd2c65c7ce98c7c653a4f0b04f9d74da3b736d64aa",
+      "sha256": "36aa76abb71e4dde67ced627b6c7ac70df24711f79495aa8684d6f89bbf1c786",
       "size": 11579
     },
     "rss/verified/part-001.json": {
