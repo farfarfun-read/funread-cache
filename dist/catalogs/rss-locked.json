@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "release_id": "2026.12.11-1045",
-  "updated_at": "2026-12-11 10:45 UTC",
+  "release_id": "2026.12.12-1053",
+  "updated_at": "2026-12-12 10:53 UTC",
   "items": [
     {
       "title": "人工精修订阅源 · 汇总导入页（共 0 条 · 0 批）",
       "summary": "经人工审核并锁定的启用订阅源",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/rss.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/rss/locked/index.html?sv=2"
     }

@@ -1,19 +1,19 @@
 {
   "schema_version": 2,
-  "release_id": "2026.12.11-1045",
-  "updated_at": "2026-12-11 10:45 UTC",
+  "release_id": "2026.12.12-1053",
+  "updated_at": "2026-12-12 10:53 UTC",
   "items": [
     {
-      "title": "全量启用订阅源 · 汇总导入页（共 324 条 · 1 批）",
+      "title": "全量启用订阅源 · 汇总导入页（共 278 条 · 1 批）",
       "summary": "B 端源池全部已启用 RSS 订阅源，按平台实测优先级排列",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/rss.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/rss/all/index.html?sv=2"
     },
     {
-      "title": "全量启用订阅源 · 第 1 批（324 条）",
-      "summary": "质量排序 #1–#324 · 共 324 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "title": "全量启用订阅源 · 第 1 批（278 条）",
+      "summary": "质量排序 #1–#278 · 共 278 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/rss.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/rss/all/index.html?sv=2#part-001"
     }

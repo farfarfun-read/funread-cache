@@ -1,82 +1,82 @@
 {
   "schema_version": 2,
-  "release_id": "2026.12.11-1045",
-  "updated_at": "2026-12-11 10:45 UTC",
+  "release_id": "2026.12.12-1053",
+  "updated_at": "2026-12-12 10:53 UTC",
   "items": [
     {
-      "title": "全量启用书源 · 汇总导入页（共 8175 条 · 10 批）",
+      "title": "全量启用书源 · 汇总导入页（共 8116 条 · 10 批）",
       "summary": "B 端源池全部已启用书源，按综合质量分降序排列",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2"
     },
     {
       "title": "全量启用书源 · 第 1 批（1000 条）",
       "summary": "质量排序 #1–#1000 · 共 1000 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-001"
     },
     {
       "title": "全量启用书源 · 第 2 批（1000 条）",
       "summary": "质量排序 #1001–#2000 · 共 1000 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-002"
     },
     {
-      "title": "全量启用书源 · 第 3 批（958 条）",
-      "summary": "质量排序 #2001–#2958 · 共 958 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "title": "全量启用书源 · 第 3 批（961 条）",
+      "summary": "质量排序 #2001–#2961 · 共 961 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-003"
     },
     {
       "title": "全量启用书源 · 第 4 批（1000 条）",
-      "summary": "质量排序 #2959–#3958 · 共 1000 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "summary": "质量排序 #2962–#3961 · 共 1000 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-004"
     },
     {
       "title": "全量启用书源 · 第 5 批（1000 条）",
-      "summary": "质量排序 #3959–#4958 · 共 1000 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "summary": "质量排序 #3962–#4961 · 共 1000 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-005"
     },
     {
       "title": "全量启用书源 · 第 6 批（1000 条）",
-      "summary": "质量排序 #4959–#5958 · 共 1000 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "summary": "质量排序 #4962–#5961 · 共 1000 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-006"
     },
     {
       "title": "全量启用书源 · 第 7 批（1000 条）",
-      "summary": "质量排序 #5959–#6958 · 共 1000 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "summary": "质量排序 #5962–#6961 · 共 1000 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-007"
     },
     {
-      "title": "全量启用书源 · 第 8 批（708 条）",
-      "summary": "质量排序 #6959–#7666 · 共 708 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "title": "全量启用书源 · 第 8 批（659 条）",
+      "summary": "质量排序 #6962–#7620 · 共 659 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-008"
     },
     {
-      "title": "全量启用书源 · 第 9 批（501 条）",
-      "summary": "质量排序 #7667–#8167 · 共 501 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "title": "全量启用书源 · 第 9 批（491 条）",
+      "summary": "质量排序 #7621–#8111 · 共 491 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-009"
     },
     {
-      "title": "全量启用书源 · 第 10 批（8 条）",
-      "summary": "质量排序 #8168–#8175 · 共 8 条",
-      "updated_at": "2026-12-11 10:45 UTC",
+      "title": "全量启用书源 · 第 10 批（5 条）",
+      "summary": "质量排序 #8112–#8116 · 共 5 条",
+      "updated_at": "2026-12-12 10:53 UTC",
       "cover": "https://farfarfun-read.github.io/funread-cache/dist/assets/book-all.svg",
       "page_url": "https://farfarfun-read.github.io/funread-cache/dist/book/all/index.html?sv=2#part-010"
     }
