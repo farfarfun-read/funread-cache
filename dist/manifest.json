@@ -1,6 +1,6 @@
 {
-  "release_id": "2026.12.31-0128",
-  "generated_at": "2026-12-31 01:28 UTC",
+  "release_id": "2027.01.01-0146",
+  "generated_at": "2027-01-01 01:46 UTC",
   "entry_schema_version": 2,
   "repo": "farfarfun-read/funread-cache",
   "branch": "master",
@@ -22,18 +22,18 @@
       "title": "精选实测书源",
       "description": "全部通过 B 端全链路实测（搜索→详情→目录→正文），优先推荐导入",
       "index_rel_path": "book/verified/index.html",
-      "source_count": 262,
+      "source_count": 264,
       "part_count": 1,
-      "total_bytes": 1359689,
+      "total_bytes": 1472762,
       "parts": [
         {
           "id": "part-001",
           "label": "精选实测书源 · 第 1 批",
-          "summary": "质量排序 #1–#262 · 共 262 条",
+          "summary": "质量排序 #1–#264 · 共 264 条",
           "rel_path": "book/verified/part-001.json",
-          "count": 262,
-          "size": 1359689,
-          "sha256": "81c8a8fe4e11d668049e6951ff54603c14fb61442e861f162a9c6aca1951538e"
+          "count": 264,
+          "size": 1472762,
+          "sha256": "51603f4d856f7196c4f2c4471d9d94d35423c9c0c26c1d98597f09511ac9de94"
         }
       ]
     },
@@ -66,63 +66,63 @@
       "title": "可发现 / 分类浏览书源",
       "description": "内置榜单与分类发现规则，适合在「发现」页直接淘书",
       "index_rel_path": "book/explore/index.html",
-      "source_count": 3831,
+      "source_count": 3771,
       "part_count": 6,
-      "total_bytes": 25957054,
+      "total_bytes": 25733164,
       "parts": [
         {
           "id": "part-001",
           "label": "可发现 / 分类浏览书源 · 第 1 批",
-          "summary": "质量排序 #1–#669 · 共 669 条",
+          "summary": "质量排序 #1–#644 · 共 644 条",
           "rel_path": "book/explore/part-001.json",
-          "count": 669,
-          "size": 4998645,
-          "sha256": "46fc4d116d602bdbb079a8a77454558f789fdd59f8f023758ac3e0ec084ec080"
+          "count": 644,
+          "size": 4989151,
+          "sha256": "2c89ee1cddab1c76fa90cf37712270e455c06ebfe7abb5c6a5d55be70f4e7a4e"
         },
         {
           "id": "part-002",
           "label": "可发现 / 分类浏览书源 · 第 2 批",
-          "summary": "质量排序 #670–#1605 · 共 936 条",
+          "summary": "质量排序 #645–#1560 · 共 916 条",
           "rel_path": "book/explore/part-002.json",
-          "count": 936,
-          "size": 4999813,
-          "sha256": "838a89351d49cf25a05caa64e6f505ff4f63423b1552b6dc7ea94e043e2b1f53"
+          "count": 916,
+          "size": 4977921,
+          "sha256": "1bfff5137f4fa274dddc1d9b695bc3fad70b8ed6d5197d23ec48d1047eb8269e"
         },
         {
           "id": "part-003",
           "label": "可发现 / 分类浏览书源 · 第 3 批",
-          "summary": "质量排序 #1606–#2400 · 共 795 条",
+          "summary": "质量排序 #1561–#2399 · 共 839 条",
           "rel_path": "book/explore/part-003.json",
-          "count": 795,
-          "size": 4999456,
-          "sha256": "956f12c7e54b8fafd3525c48e36129faa90c115618f447d4b71cf42485174487"
+          "count": 839,
+          "size": 4998735,
+          "sha256": "87212ea6fb105c923568542f0a6179d5449d32c547833e6d2011e47917be1b78"
         },
         {
           "id": "part-004",
           "label": "可发现 / 分类浏览书源 · 第 4 批",
-          "summary": "质量排序 #2401–#3217 · 共 817 条",
+          "summary": "质量排序 #2400–#3192 · 共 793 条",
           "rel_path": "book/explore/part-004.json",
-          "count": 817,
-          "size": 4973608,
-          "sha256": "bb3cb54e781be146f6b0aec983181eb1ee7059693144c40563f3c1327cce97ee"
+          "count": 793,
+          "size": 4997792,
+          "sha256": "a7f97e563ef5d92564240ced68b27662919c5f19ce791a9102fed02fae657d01"
         },
         {
           "id": "part-005",
           "label": "可发现 / 分类浏览书源 · 第 5 批",
-          "summary": "质量排序 #3218–#3688 · 共 471 条",
+          "summary": "质量排序 #3193–#3661 · 共 469 条",
           "rel_path": "book/explore/part-005.json",
-          "count": 471,
-          "size": 4997153,
-          "sha256": "ce48b69bb11cc57a92910114890e2112e2a9e5833af7f949cb19f0e97c4126b9"
+          "count": 469,
+          "size": 4998962,
+          "sha256": "89e5117ae5fa941c4888937629c7efed596580e760239e0808dfd83402d9c59f"
         },
         {
           "id": "part-006",
           "label": "可发现 / 分类浏览书源 · 第 6 批",
-          "summary": "质量排序 #3689–#3831 · 共 143 条",
+          "summary": "质量排序 #3662–#3771 · 共 110 条",
           "rel_path": "book/explore/part-006.json",
-          "count": 143,
-          "size": 988379,
-          "sha256": "d5aa047f8bf6748f29c264a27dc0914a1bd44e696e4521f1bdea594b7fcae216"
+          "count": 110,
+          "size": 770603,
+          "sha256": "6d840f5956d4d1c6cab4b0c33780c3d18af3a2d56ece96960cbaa0f8babeb6ba"
         }
       ]
     },
@@ -133,72 +133,72 @@
       "title": "全量启用书源",
       "description": "B 端源池全部已启用书源，按综合质量分降序排列",
       "index_rel_path": "book/all/index.html",
-      "source_count": 6484,
+      "source_count": 6390,
       "part_count": 7,
-      "total_bytes": 29344664,
+      "total_bytes": 29045156,
       "parts": [
         {
           "id": "part-001",
           "label": "全量启用书源 · 第 1 批",
-          "summary": "质量排序 #1–#962 · 共 962 条",
+          "summary": "质量排序 #1–#868 · 共 868 条",
           "rel_path": "book/all/part-001.json",
-          "count": 962,
-          "size": 3911266,
-          "sha256": "01f195e0857e78e9eb7f26e01111051e0ba9017112d8c280dc7ed6e4efb2401f"
+          "count": 868,
+          "size": 3611852,
+          "sha256": "ab181d30b0352bf3a164919dfb835daab17ea136d68e4777aaa306d28aeb3964"
         },
         {
           "id": "part-002",
           "label": "全量启用书源 · 第 2 批",
-          "summary": "质量排序 #963–#1955 · 共 993 条",
+          "summary": "质量排序 #869–#1861 · 共 993 条",
           "rel_path": "book/all/part-002.json",
           "count": 993,
-          "size": 4983397,
-          "sha256": "ee3e62099b0baa533bbbef7a9fcf374beb7719edee05d46333406d277b8ec398"
+          "size": 4983303,
+          "sha256": "b859463520b210eb0ce5a1774e467e889f4cb4d2ecd6a5f2dc16db150d853dcc"
         },
         {
           "id": "part-003",
           "label": "全量启用书源 · 第 3 批",
-          "summary": "质量排序 #1956–#2955 · 共 1000 条",
+          "summary": "质量排序 #1862–#2861 · 共 1000 条",
           "rel_path": "book/all/part-003.json",
           "count": 1000,
           "size": 4793323,
-          "sha256": "96239f352c366417875b31bca9ba7ba0d6bd3a39ca8e51f329e2917fb70f0b11"
+          "sha256": "42ee2bfed42070512dddc873886877b4bb0b8afb99d1d6d3cfdad1bac520290e"
         },
         {
           "id": "part-004",
           "label": "全量启用书源 · 第 4 批",
-          "summary": "质量排序 #2956–#3955 · 共 1000 条",
+          "summary": "质量排序 #2862–#3861 · 共 1000 条",
           "rel_path": "book/all/part-004.json",
           "count": 1000,
           "size": 3168527,
-          "sha256": "c249887c8ebd3146be9d918e96beb9b7373dd814fddb0400a57c211f14178686"
+          "sha256": "a9cfce21b0d58e7b1dc0246a484cf9c9e9b491abff56ab7cacc8b36576e7d63d"
         },
         {
           "id": "part-005",
           "label": "全量启用书源 · 第 5 批",
-          "summary": "质量排序 #3956–#4955 · 共 1000 条",
+          "summary": "质量排序 #3862–#4861 · 共 1000 条",
           "rel_path": "book/all/part-005.json",
           "count": 1000,
           "size": 2722766,
-          "sha256": "b847fb9fe1827f55816304e34e3f5baa311116ec9ddfcabcf321c44bc480aa1b"
+          "sha256": "047d1576c2c789bf6c9445722f0936653b6b2c292709c05a37aaee496749fe52"
         },
         {
           "id": "part-006",
           "label": "全量启用书源 · 第 6 批",
-          "summary": "质量排序 #4956–#5955 · 共 1000 条",
+          "summary": "质量排序 #4862–#5861 · 共 1000 条",
           "rel_path": "book/all/part-006.json",
           "count": 1000,
           "size": 4956786,
-          "sha256": "368cd9aa38563a9d7cbd4c90fb09bce4f7999c4b46cc93fa621693a023ee430e"
+          "sha256": "664103263ac4cfba56577e6374db7036733bda3e48237597f63ce259d33e3501"
         },
         {
           "id": "part-007",
           "label": "全量启用书源 · 第 7 批",
-          "summary": "质量排序 #5956–#6484 · 共 529 条",
+          "summary": "质量排序 #5862–#6390 · 共 529 条",
           "rel_path": "book/all/part-007.json",
           "count": 529,
           "size": 4808599,
-          "sha256": "3a777f65c77963f702b5913835d9d97f0ecc376a0953ee383288c85369785d82"
+          "sha256": "c21d92244b1bcc3195bd44acd62db90f01069d1c25839533c949f04491498852"
         }
       ]
     },
@@ -289,67 +289,67 @@
       "size": 360
     },
     "book/all/index.html": {
-      "sha256": "efd85c84e0133086291a71fc35bc9274c0f4be8b9dfcc60913ddf1c95c8add5f",
+      "sha256": "944f22e93961c85ba73c01ed7dd802fc233fa2fddcd27c12e3697683067996dc",
       "size": 17362
     },
     "book/all/part-001.json": {
-      "sha256": "01f195e0857e78e9eb7f26e01111051e0ba9017112d8c280dc7ed6e4efb2401f",
-      "size": 3911266
+      "sha256": "ab181d30b0352bf3a164919dfb835daab17ea136d68e4777aaa306d28aeb3964",
+      "size": 3611852
     },
     "book/all/part-002.json": {
-      "sha256": "ee3e62099b0baa533bbbef7a9fcf374beb7719edee05d46333406d277b8ec398",
-      "size": 4983397
+      "sha256": "b859463520b210eb0ce5a1774e467e889f4cb4d2ecd6a5f2dc16db150d853dcc",
+      "size": 4983303
     },
     "book/all/part-003.json": {
-      "sha256": "96239f352c366417875b31bca9ba7ba0d6bd3a39ca8e51f329e2917fb70f0b11",
+      "sha256": "42ee2bfed42070512dddc873886877b4bb0b8afb99d1d6d3cfdad1bac520290e",
       "size": 4793323
     },
     "book/all/part-004.json": {
-      "sha256": "c249887c8ebd3146be9d918e96beb9b7373dd814fddb0400a57c211f14178686",
+      "sha256": "a9cfce21b0d58e7b1dc0246a484cf9c9e9b491abff56ab7cacc8b36576e7d63d",
       "size": 3168527
     },
     "book/all/part-005.json": {
-      "sha256": "b847fb9fe1827f55816304e34e3f5baa311116ec9ddfcabcf321c44bc480aa1b",
+      "sha256": "047d1576c2c789bf6c9445722f0936653b6b2c292709c05a37aaee496749fe52",
       "size": 2722766
     },
     "book/all/part-006.json": {
-      "sha256": "368cd9aa38563a9d7cbd4c90fb09bce4f7999c4b46cc93fa621693a023ee430e",
+      "sha256": "664103263ac4cfba56577e6374db7036733bda3e48237597f63ce259d33e3501",
       "size": 4956786
     },
     "book/all/part-007.json": {
-      "sha256": "3a777f65c77963f702b5913835d9d97f0ecc376a0953ee383288c85369785d82",
+      "sha256": "c21d92244b1bcc3195bd44acd62db90f01069d1c25839533c949f04491498852",
       "size": 4808599
     },
     "book/explore/index.html": {
-      "sha256": "0065bd22d64329f4f1b69593d453e1839a0561a013029d7fe687b12aebc45bf8",
+      "sha256": "eaf63404d91bc544e92c4a19e68f1840e9332f4ae2a582f94f7734524ff714f4",
       "size": 16613
     },
     "book/explore/part-001.json": {
-      "sha256": "46fc4d116d602bdbb079a8a77454558f789fdd59f8f023758ac3e0ec084ec080",
-      "size": 4998645
+      "sha256": "2c89ee1cddab1c76fa90cf37712270e455c06ebfe7abb5c6a5d55be70f4e7a4e",
+      "size": 4989151
     },
     "book/explore/part-002.json": {
-      "sha256": "838a89351d49cf25a05caa64e6f505ff4f63423b1552b6dc7ea94e043e2b1f53",
-      "size": 4999813
+      "sha256": "1bfff5137f4fa274dddc1d9b695bc3fad70b8ed6d5197d23ec48d1047eb8269e",
+      "size": 4977921
     },
     "book/explore/part-003.json": {
-      "sha256": "956f12c7e54b8fafd3525c48e36129faa90c115618f447d4b71cf42485174487",
-      "size": 4999456
+      "sha256": "87212ea6fb105c923568542f0a6179d5449d32c547833e6d2011e47917be1b78",
+      "size": 4998735
     },
     "book/explore/part-004.json": {
-      "sha256": "bb3cb54e781be146f6b0aec983181eb1ee7059693144c40563f3c1327cce97ee",
-      "size": 4973608
+      "sha256": "a7f97e563ef5d92564240ced68b27662919c5f19ce791a9102fed02fae657d01",
+      "size": 4997792
     },
     "book/explore/part-005.json": {
-      "sha256": "ce48b69bb11cc57a92910114890e2112e2a9e5833af7f949cb19f0e97c4126b9",
-      "size": 4997153
+      "sha256": "89e5117ae5fa941c4888937629c7efed596580e760239e0808dfd83402d9c59f",
+      "size": 4998962
     },
     "book/explore/part-006.json": {
-      "sha256": "d5aa047f8bf6748f29c264a27dc0914a1bd44e696e4521f1bdea594b7fcae216",
-      "size": 988379
+      "sha256": "6d840f5956d4d1c6cab4b0c33780c3d18af3a2d56ece96960cbaa0f8babeb6ba",
+      "size": 770603
     },
     "book/locked/index.html": {
-      "sha256": "484da642a2d3efbf96caa709f83337e112ac779d7e11ba58ad0365713569e0eb",
+      "sha256": "5f3725fb6dc7a76573c323606e335eb17ce477c9a5fab74873d560304140a0af",
       "size": 11590
     },
     "book/locked/part-001.json": {
@@ -357,55 +357,55 @@
       "size": 2238
     },
     "book/verified/index.html": {
-      "sha256": "3b7b0394a15654a91829fd1e221d1b17baeb463fd1c817f53443a38f8e689b5a",
+      "sha256": "08c2d8d87c73639afa9982af63f4aa1cbcc232d78e2f4df55e307cb0309f2ea5",
       "size": 11611
     },
     "book/verified/part-001.json": {
-      "sha256": "81c8a8fe4e11d668049e6951ff54603c14fb61442e861f162a9c6aca1951538e",
-      "size": 1359689
+      "sha256": "51603f4d856f7196c4f2c4471d9d94d35423c9c0c26c1d98597f09511ac9de94",
+      "size": 1472762
     },
     "catalogs/book-all.json": {
-      "sha256": "b5587c3b82c03f1850f4260a4718de4cab1b767a0fda9a1ef5fb82671efeb700",
+      "sha256": "03f2318ceb40b40ecb26a981cdf493915f06e5d6e24cf01941fa06823d8a8403",
       "size": 3179
     },
     "catalogs/book-explore.json": {
-      "sha256": "728dda04d1126dac2fce8ef450bb9c6e4da13bd79093163aa3c8d899f7266573",
+      "sha256": "07f552f8ba9ba0b1609b93f60b63cb4334d0847012291dac38a7ce79812d3671",
       "size": 2940
     },
     "catalogs/book-locked.json": {
-      "sha256": "6fb7f3804039a9f42d70aebbcbdcb09a7ad9adce277428f7e51c5cfbbf3c0fa6",
+      "sha256": "f3eb8e8a8818a1a45d678015b9d1c300f2c629369cac505c329401ac2e7ec6ee",
       "size": 926
     },
     "catalogs/book-verified.json": {
-      "sha256": "9f68a5818b214e4a0fb5996876bd53503b7fab42d2577d469aa194303678c750",
+      "sha256": "cff984a47675a4a56d48d919a373bc3b7902a511992b6e277f9762cdd29084d6",
       "size": 951
     },
     "catalogs/meta.json": {
-      "sha256": "3bb6d183fd25de7ad30aa35202652bbdc3117194f62f91d5f5d5ad3e3d344049",
+      "sha256": "a13f380f712447c4c00869204e927cfafb014d986eb9c4ab8733f16d05f250a5",
       "size": 1035
     },
     "catalogs/rss-all.json": {
-      "sha256": "fe55c40b6f432cfef76c303b82e85ddfcdca29a0a93ae857edec8b200f2946b1",
+      "sha256": "0550fddac126801229fd81d3221d5cde04a8b0b56f249816cb92297d089c4db7",
       "size": 905
     },
     "catalogs/rss-locked.json": {
-      "sha256": "18c2d53b12e719b99b99dc1b398f0abbe9023911551f7ab759ef773bb150cd88",
+      "sha256": "cdd7c56b46d74a9a6741555ee9546c6d416e8e996af693919d4f40675ad1c895",
       "size": 504
     },
     "catalogs/rss-verified.json": {
-      "sha256": "0a8fb482193e23673de258bb7de31062e1f9a892a2d9ed1426764a84ec7d096a",
+      "sha256": "0ab256a0b251e2910f4f3954480b5d1ff20e53abc1288bd26b045238c1fdf8a7",
       "size": 901
     },
     "entry.json": {
-      "sha256": "cc8e513996b0fdb79855ab08deddba20940be6f3f37c4ed8a0d789625d1fc297",
+      "sha256": "1ccbfb605f8bdfbefc085b5549409bb0de2acf2ae5e151e55a30a8af9879b7a2",
       "size": 1323
     },
     "index.html": {
-      "sha256": "f20885118361aff1e84f8e968e535599e4e8be7a9cbb887ce54299c929b42d11",
+      "sha256": "3c93792e69e8aed0039fca480ea49a59c2b14b11ef34eb2400685421f50e3a41",
       "size": 14186
     },
     "rss/all/index.html": {
-      "sha256": "e559fcefca9080696584ce530815905ab4ee6c2ad35a90536fd874a3bfa9f592",
+      "sha256": "0244785ba45884e7ea51c42df684f8817e9ae5dad8a24ff30a9ca30f6b74c440",
       "size": 11568
     },
     "rss/all/part-001.json": {
@@ -413,11 +413,11 @@
       "size": 832383
     },
     "rss/locked/index.html": {
-      "sha256": "775f2289f729d60aa3579364b33fb81c409054cd5c0cb9826dedcf143eca5d6a",
+      "sha256": "3c942e11e854bb87fd7bb51a68de5485fdaddc0037e7ae518cabedd80bfaf6f6",
       "size": 10694
     },
     "rss/verified/index.html": {
-      "sha256": "aea51d5c5797301ccfdda11dd89f51d7ad1c6dcbb1782c926c95035310022106",
+      "sha256": "9ac802dae7615ea87e23023c53dc75cfa7a03aa97afb8ac437a64038693fd02d",
       "size": 11579
     },
     "rss/verified/part-001.json": {
